@@ -6,3 +6,7 @@ This approach is very interesting for ETL (extract, tranform, load) processing, 
 
 For using (through any java project), you just have to inform the XBRL files you'd like to handle so, and use some j-easyXBRL methods. You can see how to use in the sample directory.
 
+Following figure, it's possible to see how much time the j-easyLibrary load every accounting/financial elements which are contained in a XBRL instance and its Label linkbase.
+
+![](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl_.jpg)
+
