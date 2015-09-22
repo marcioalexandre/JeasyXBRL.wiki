@@ -8,5 +8,5 @@ For using (through any java project), you just have to inform the XBRL files you
 
 Following figure, it's possible to see how much time (milliseconds) the j-easyLibrary load every accounting/financial elements which are contained in a XBRL instance and its Label linkbase.
 
-![](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl_.jpg)
+![](https://xbrlframework.files.wordpress.com/2015/09/jeasyxbrl_screenshot.jpg)
 
