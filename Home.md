@@ -1,4 +1,4 @@
-![](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl.jpg)
+![](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl_short.jpg)
 
 J-easyXBRL is a java-based library which allows in-memory processing of financial data presented in native XML documents. 
 
