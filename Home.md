@@ -8,7 +8,7 @@ For using (through any java project), you just have to inform the XBRL files you
 
 Following figure, it's possible to see how much time (milliseconds) the j-easyLibrary load every accounting/financial elements which are contained in a XBRL instance and its Label linkbase.
 
-![](https://xbrlframework.files.wordpress.com/2015/09/jeasyxbrl_screenshot.jpg)
+[![](https://xbrlframework.files.wordpress.com/2015/09/jeasyxbrl_screenshot.jpg)](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl_screenshot.jpg)
 
 Following imagem, it is possible to see how you can laod the native financial (XBRL) files through JeasyXBRL. The JeasyXBRL has a method for printing every XBRL data, however this method is just for java developer tests the integration of his application with JeasyXBRL library.
 
