@@ -10,3 +10,7 @@ Following figure, it's possible to see how much time (milliseconds) the j-easyLi
 
 ![](https://xbrlframework.files.wordpress.com/2015/09/jeasyxbrl_screenshot.jpg)
 
+Following imagem, it is possible to see how you can laod the native financial (XBRL) files through JeasyXBRL. The JeasyXBRL has a method for printing every XBRL data, however this method is just for java developer tests the integration of his application with JeasyXBRL library.
+
+![](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl_code1.jpg)
+
