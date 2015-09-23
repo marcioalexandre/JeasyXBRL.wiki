@@ -1,1 +1,1 @@
-https://marcioalexandre.wordpress.com/projects/java-easyxbrl/
+https://marcioalexandre.wordpress.com/projects/jeasyxbrl/
