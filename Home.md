@@ -4,6 +4,8 @@ $Documentation{ [ [jeasyXBRL0.1 ](https://marcioalexandre.files.wordpress.com/20
 
 $Website{ [ [jeasyXBRL0.1 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.1%28beta%29) ] , [ [jeasyXBRL0.2 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.2%28beta%29) ] }
 
+$JavaFile{ [ [jeasyxbrl-2.0.jar[(http://sourceforge.net/projects/xbrlframework/files/JeasyXBRL/) ] }
+
 jeasyXBRL is a java-based XBRL library which allows in-memory processing of financial data presented in native XML documents.
 
 This approach is very interesting for ETL (extract, tranform, load) processing, OLAP and Data Mining techniques, in which a high performance is a very important point. There are no limits for how you can use it, this library provides every financial data in memory (from XBRL taxonomy), and you can manipulate these data as you want, as easy as an object-oriented java class.
