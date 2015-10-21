@@ -20,5 +20,7 @@ Below it's easy to understand how you can work with easyXBRL:
 
 These libraries return to computer memory a multidimensional data (following figure) based on XBRL data from native files. It is fundamental to know about the structure of these data for consuming them in your system. Then, jeasyXBRL returns a (or a list of) XBRL Instance, in which has all its elements. Each element has no one or many label linkbases.
 
-![](*https://marcioalexandre.files.wordpress.com/2015/10/easyxbrl015_jeasyxbrl02_data.jpg)
-![](**https://marcioalexandre.files.wordpress.com/2015/10/o4x-data-0-3.jpg?w=599&h=442)
+*
+![](https://marcioalexandre.files.wordpress.com/2015/10/easyxbrl015_jeasyxbrl02_data.jpg)
+**
+![](https://marcioalexandre.files.wordpress.com/2015/10/o4x-data-0-3.jpg?w=599&h=442)
