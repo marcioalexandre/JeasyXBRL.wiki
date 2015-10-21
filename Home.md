@@ -1,6 +1,6 @@
 ![](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl_short.jpg)
 
-$Documentation{ [ [jeasyXBRL-0.1 ](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf) ] , [ jeasyXBRL-0.2 (*) ] , [ jeasyXBRL-0.3 (**) }
+$Documentation{ [ [jeasyXBRL-0.1 ](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf) ] , [ jeasyXBRL-0.2 (soon) ] , [ jeasyXBRL-0.3 (soon) }
 
 $Website{ [ [jeasyXBRL0.1 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.1%28beta%29) ] , [ [jeasyXBRL0.2 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.2%28beta%29) ] }
 
@@ -14,7 +14,7 @@ For using (through python project), you just have to inform the XBRL files you'd
 
 Below it's easy to understand how you can work with easyXBRL:
 
-![](https://marcioalexandre.files.wordpress.com/2015/10/jeasyxbrl_layers.jpg?w=320&h=446)
+![](https://marcioalexandre.files.wordpress.com/2015/10/jeasyxbrl-0-3.jpg?w=320&h=446)
 
 **XBRL Multidimensional data (in memory):**
 
