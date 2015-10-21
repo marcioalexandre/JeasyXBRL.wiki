@@ -1,6 +1,6 @@
 ![](https://marcioalexandre.files.wordpress.com/2015/09/jeasyxbrl_short.jpg)
 
-$Documentation{ [ [jeasyXBRL-0.1 ](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf) ] , [ jeasyXBRL-0.2 (*) ] , [ jeasyXBRL-0.3(**) }
+$Documentation{ [ [jeasyXBRL-0.1 ](https://marcioalexandre.files.wordpress.com/2015/10/marciosilva_documentation_betaversion0-1.pdf) ] , [ jeasyXBRL-0.2 (*) ] , [ jeasyXBRL-0.3 (**) }
 
 $Website{ [ [jeasyXBRL0.1 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.1%28beta%29) ] , [ [jeasyXBRL0.2 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.2%28beta%29) ] }
 
@@ -22,5 +22,6 @@ These libraries return to computer memory a multidimensional data (following fig
 
 *
 ![](https://marcioalexandre.files.wordpress.com/2015/10/easyxbrl015_jeasyxbrl02_data.jpg)
+
 **
 ![](https://marcioalexandre.files.wordpress.com/2015/10/o4x-data-0-3.jpg?w=599&h=442)
