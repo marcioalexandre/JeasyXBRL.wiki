@@ -10,7 +10,7 @@ jeasyXBRL is a java-based XBRL library which allows in-memory processing of fina
 
 This approach is very interesting for ETL (extract, tranform, load) processing, OLAP and Data Mining techniques, in which a high performance is a very important point. There are no limits for how you can use it, this library provides every financial data in memory (from XBRL taxonomy), and you can manipulate these data as you want, as easy as an object-oriented java class.
 
-For using (through python project), you just have to inform the XBRL files you'd like to handle so, and use some easyXBRL methods, as folling link: https://github.com/marcioalexandre/JeasyXBRL/blob/master/src/sample/index.java/index.py.
+For using (through python project), you just have to inform the XBRL files you'd like to handle so, and use some easyXBRL methods, as folling link: https://github.com/marcioalexandre/JeasyXBRL/blob/master/src/sample/index.java.
 
 Below it's easy to understand how you can work with easyXBRL:
 
