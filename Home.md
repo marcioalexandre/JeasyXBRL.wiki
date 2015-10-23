@@ -4,7 +4,7 @@ $Documentation{ [ [jeasyXBRL-0.1 ](https://marcioalexandre.files.wordpress.com/2
 
 $Website{ [ [jeasyXBRL0.1 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.1%28beta%29) ] , [ [jeasyXBRL0.2 ](https://github.com/marcioalexandre/JeasyXBRL/wiki/jeasyXBRL0.2%28beta%29) ] }
 
-$JavaFile{ [ [jeasyxbrl-0.3.jar](http://sourceforge.net/projects/xbrlframework/files/JeasyXBRL/) ] (It's recommended the last version) }
+$JavaFile{ [ [jeasyxbrl-0.3.jar](http://sourceforge.net/projects/xbrlframework/files/JeasyXBRL/) ] - It's recommended the last version - }
 
 jeasyXBRL is a java-based XBRL library which allows in-memory processing of financial data presented in native XML documents.
 
